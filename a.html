@@ -1,0 +1,58 @@
+<html>
+    <body>
+        <p id="i1"></p>
+        <p id="i2"></p>
+        <p id="i3"></p>
+        <p id="i4"></p>
+        <p id="i5"></p>
+        <script>
+            var x;//undefined : absenece of value: considered as no value //NaN
+            document.getElementById("i1").innerHTML=x+1;//NaN+1=NaN
+            x=null;//null: absence of value : considered as 0
+          
+          /*  document.getElementByid("i2").innerHTML = x+1;//0+1=1
+            //display Zareen 10 times
+            1
+            2
+            3
+            .
+            .
+            10
+            */
+           var i=1;
+           while(i<=10){
+            document.write(i+"Hello<br>");
+            i=i+1;
+           }
+           /*
+           i=1
+           while (i <= 500){
+           x=Math.random();
+           document.write(x + " *** ");
+           i = i+1;
+           }
+           */
+           //check whether the number id positive, negative or zero
+           var n=0;
+           if(n>0)
+           document.getElementById("i3").innerHTML=n+" is positive number";
+        else if (n>0) 
+        document.getElementById("i3").innerHTML = n + " is negative number";
+       else
+        document.getElementById("i3").innerHTML = n + " is zero";
+    function f1(){
+        const x=30
+        if(x>10){
+            // x=x+2;//x=32
+            let y=x*2;//y=64
+            var z = x * 2;//y=^$
+
+        }
+        document.getElementById("i5").innerHTML = z;
+        document.getElementById("i4").innerHTML=y;
+    }
+    f1();
+
+        </script>
+    </body>
+</html>
